@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { mockIssues } from '../data/mockData';
 import { UploadCloud, CheckCircle, Clock, CheckSquare } from 'lucide-react';
 

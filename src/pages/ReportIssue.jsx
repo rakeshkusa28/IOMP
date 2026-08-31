@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Camera, MapPin, UploadCloud, CheckCircle, AlertTriangle, Loader2 } from 'lucide-react';
+import { useState } from 'react';
+import { MapPin, UploadCloud, CheckCircle, AlertTriangle, Loader2 } from 'lucide-react';
 
 const ReportIssue = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
